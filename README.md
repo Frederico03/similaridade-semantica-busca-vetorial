@@ -1,0 +1,1 @@
+# Esse é apenas um projeto de aprendizado, que realiza o embedding com frases compostas de dados do arquivo csv e realiza buscas vetoriais, mostrando na prática como funciona a similaridade no contexto de LLM.
